@@ -1,0 +1,13 @@
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+compile_commands.json
+.cache/
+.clangd/
+.DS_Store
+*.log
+gdb_history
